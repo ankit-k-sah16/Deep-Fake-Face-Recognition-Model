@@ -1,0 +1,8 @@
+opencv-python
+opencv-contrib-python
+numpy 
+matplotlib
+mtcnn
+pandas
+glob2
+tensorflow
